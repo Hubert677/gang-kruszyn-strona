@@ -2,6 +2,12 @@
 
 Publiczna strona informacyjna. Czat jest prowadzony jako komentarze w prywatnym wątku GitHub, dlatego widzą go wyłącznie osoby zaproszone do prywatnego repozytorium.
 
+## Pobierz stronę
+
+[Pobierz `gang-kruszyn-strona.zip`](https://github.com/Hubert677/gang-kruszyn-strona/raw/main/gang-kruszyn-strona.zip)
+
+Po pobraniu rozpakuj ZIP i otwórz `public/index.html` w przeglądarce.
+
 ## Jak dołączyć do czatu
 
 1. Zaloguj się do GitHuba.
